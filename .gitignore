@@ -1,0 +1,49 @@
+# --- [ Unity ] ---
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# Không ignore các file .meta trong Assets dù nó trùng tên với thư mục bị ignore
+!/[Aa]ssets/**/*.meta
+
+# --- [ IDE & OS ] ---
+# Visual Studio
+.vs/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.unityproj
+*.booproj
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+*.die
+
+# VS Code
+.vscode/
+
+# OS rác
+.DS_Store
+Thumbs.db
+
+# --- [ Khác ] ---
+*.pidb
+*.pidb.meta
+*.pdb
+*.pdb.meta
+*.mdb
+*.mdb.meta
+
+# Crashlytics
+crashlytics-build.properties
+
+# --- [ Asset Store ] ---
+# Thường các tool từ Asset Store sẽ tạo file rác trong Assets
+/[Aa]ssets/AssetStoreTools*
